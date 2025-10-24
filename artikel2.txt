@@ -1,0 +1,14 @@
+<html>
+    <head>
+        <title>Manfaat Menanam Tanaman di Rumah</title>
+    </head>
+    <body>
+        <h1>Manfaat Menanam Tanaman di Rumah</h1>
+        <p>Menanam tanaman tidak hanya mempercantik rumah, tetapi juga memberikan manfaat bagi kesehatan dan lingkungan. Tanaman menghasilkan oksigen dan membantu membersihkan udara dari polutan.</p>
+
+        <p>Selain itu, kegiatan berkebun dapat menjadi terapi yang menenangkan. Banyak penelitian menunjukkan bahwa berinteraksi dengan tanaman dapat menurunkan stres dan meningkatkan suasana hati.</p>
+        <P>Tidak perlu halaman luas — kamu bisa mulai dengan pot kecil di jendela dapur. Pilih tanaman yang mudah dirawat seperti lidah mertua, sirih gading, atau kaktus mini.
+Dengan sedikit perawatan, rumahmu akan terasa lebih segar dan asri setiap hari.</P>
+
+    </body>
+</html>

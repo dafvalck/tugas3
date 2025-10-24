@@ -1,0 +1,13 @@
+<html>
+    <head>
+        <title>Mengapa Belajar Coding Itu Penting di Masa Kini</title>
+        <body>
+            <h1>Mengapa Belajar Coding Itu Penting di Masa Kini</h1>
+
+            <p>Coding atau pemrograman kini bukan hanya untuk para profesional IT. Di era serba digital, kemampuan memahami logika komputer menjadi nilai tambah bagi siapa pun.</p>
+            <p>Belajar coding melatih kita berpikir logis, kreatif, dan sistematis. Misalnya, dengan mempelajari HTML dan CSS, seseorang bisa membuat website pribadi atau portofolio online.
+Bahkan banyak profesi di luar teknologi — seperti desain, bisnis, dan marketing — yang kini membutuhkan dasar pemrograman untuk mengotomatisasi pekerjaan dan menganalisis data</p>
+<P>Mulailah dengan bahasa sederhana seperti Python atau JavaScript. Sekali kamu memahami dasarnya, dunia digital akan terasa lebih mudah dikuasai.</P>
+        </body>
+    </head>
+</html>

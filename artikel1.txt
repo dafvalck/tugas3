@@ -1,0 +1,13 @@
+<html>
+    <head>
+        <title>Pentingnya Menjaga Kesehatan Mental di Era Digital</title>
+    </head>
+    <body>
+        <h1>Pentingnya Menjaga Kesehatan Mental di Era Digital</h1>
+        
+        <p>Di era modern, banyak orang terjebak dalam tekanan media sosial dan pekerjaan yang tiada henti. Kesehatan mental kini menjadi hal yang sama pentingnya dengan kesehatan fisik.</p>
+        <p>Menjaga keseimbangan antara dunia digital dan dunia nyata adalah langkah utama. Misalnya, membatasi waktu layar (screen time) dan melakukan aktivitas fisik ringan setiap hari bisa membantu pikiran tetap tenang</p>
+        <p>Selain itu, berbicara dengan teman atau keluarga tentang perasaan juga sangat membantu. Jangan ragu untuk mencari bantuan profesional bila merasa kewalahan.
+Kesehatan mental yang baik membuat kita lebih produktif, bahagia, dan mampu menghadapi tantangan hidup dengan bijak</p>
+    </body>
+</html>
